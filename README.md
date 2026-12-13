@@ -16,6 +16,10 @@ An interactive electricity demand forecast for Merry Shipmas 2026 (Open build), 
 
 ![Two campus buildings respond differently to a 50% reduction](preview.png)
 
+## Browser replay
+
+Download [index.html](index.html) and open it locally for all three case studies, the scenario slider and CSV downloads. This standalone edition uses precomputed results. Run `python build_static.py` to rebuild it from `replay.html` and the cached forecasts. For live inference and custom uploads, use the Python app below.
+
 ## Try it
 
 1. In **Campus closures**, move from 0% to 50%. Compare the green forecast, orange adjustment and black meter readings on the day after Thanksgiving.
