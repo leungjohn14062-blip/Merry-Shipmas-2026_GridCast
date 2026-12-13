@@ -18,6 +18,8 @@ An interactive electricity demand forecast for Merry Shipmas 2026 (Open build), 
 
 ## Browser replay
 
+**[Open GridCast Xmas](https://johnleung2811-gridcast-xmas.static.hf.space/)** · [Hugging Face Space](https://huggingface.co/spaces/JohnLeung2811/GridCast-Xmas)
+
 Download [index.html](index.html) and open it locally for all three case studies, the scenario slider and CSV downloads. This standalone edition uses precomputed results. Run `python build_static.py` to rebuild it from `replay.html` and the cached forecasts. For live inference and custom uploads, use the Python app below.
 
 ## Try it
