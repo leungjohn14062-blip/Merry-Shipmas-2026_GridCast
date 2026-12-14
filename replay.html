@@ -18,18 +18,18 @@ article{min-width:0}article svg{width:100%;display:block;touch-action:pan-y}arti
 @media(max-width:750px){main{padding:10px}header,section,article{padding:16px}header svg{display:none}header p{max-width:none}section{display:block}#slider{margin-top:12px}nav{gap:0;margin:12px 0}button{font-size:12px;padding:11px 9px}h2{font-size:23px}.legend{gap:9px}}
 </style>
 <main><header><small>GridCast Xmas &nbsp; / &nbsp; Merry Shipmas 2026</small>
-<h1>When the campus goes quiet</h1><p>Explore real electricity readings and Chronos-3 Mini forecasts, hour by hour.</p>
+<h1>When the campus goes quiet</h1><p>A campus energy manager is planning for a holiday closure. Should they lower tomorrow's electricity forecast for both buildings, or does one forecast already reflect the quieter day?</p>
 <svg viewBox="0 0 320 140" aria-hidden="true"><g fill="none" stroke="#65bba4"><path d="M0 109 Q52 95 82 108 T151 69 T222 45 T320 80" stroke-width="42" opacity=".19"/><path d="M0 109 Q52 95 82 108 T151 69 T222 45 T320 80" stroke-width="3"/><path d="M0 111 L49 105 98 116 152 88 204 99 248 90 320 100" stroke="#f7c677" stroke-dasharray="6 5" stroke-width="2"/></g><g fill="#ffdf9f"><circle cx="152" cy="88" r="4"/><path d="M100 16l3 11 10 3-10 3-3 11-3-11-10-3 10-3zM266 9l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></g></svg></header>
 <nav aria-label="Case studies"><button>Campus closures</button><button>July holiday</button><button>Winter grid</button></nav>
 <section><div><small id="date"></small><h2 id="question"></h2><p id="story"></p></div>
 <div id="slider"><label for="dip">All-day reduction</label><output id="percent" for="dip">50%</output><input id="dip" type="range" min="0" max="50" value="50" step="5"></div></section>
 <div id="charts"></div><aside id="note"></aside>
-<footer><button id="download">↓ Download hourly CSV</button><span>Precomputed replay · Local time · Observed weather</span><a href="https://github.com/leungjohn14062-blip/Merry-Shipmas-2026_GridCast" target="_blank" rel="noopener">Full app &amp; sources ↗</a></footer>
+<footer><button id="download">↓ Download hourly CSV</button><span>Chronos-3 Mini · Precomputed replay · Local time · Observed weather</span><a href="https://github.com/leungjohn14062-blip/Merry-Shipmas-2026_GridCast" target="_blank" rel="noopener">Full app &amp; sources ↗</a></footer>
 <aside>Building Data Genome 2 · Miller et al. (2020) · adapted hourly data <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · PJM East · Open-Meteo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></aside></main>
 <script>
 const data=/*DATA*/{}, $=id=>document.getElementById(id);
 const cases=[
-['24 Nov 2017 · Thanksgiving weekend','Can a closure hint make a forecast worse?','Move the slider to compare two campus buildings. The same hint can correct an overestimate or push an already low forecast too far.','The original experiment tested four settings after the event. 50% worked best for Fox. Bull has seven missing readings, shown as gaps and excluded from scoring. The slider replays eleven independently computed settings.'],
+['24 Nov 2017 · Thanksgiving weekend','Which building needs an adjustment?','Try 0% and 50%. Compare each forecast with the meter readings. A lower mean absolute error (MAE) means a closer match.','The original experiment tested four settings after the event. 50% worked best for Fox. Bull has seven missing readings, shown as gaps and excluded from scoring. The slider replays eleven independently computed settings.'],
 ['11 Jul 2017 · Peacock','What if last Tuesday was a holiday?','Copying the previous week also copies the Fourth of July. Compare that baseline with the forecast for a regular Tuesday.','The weekly baseline uses the reading from exactly 168 hours earlier. The model uses eight weeks of history, temperature and holiday flags.'],
 ['27–28 Dec 2017 · PJM East','How did the grid respond to a cold spell?','Follow two winter days at grid scale. Compare the forecast with demand measured in megawatts.','This replay uses observed temperature, as if the weather forecast had been perfect. It is separate from the year-long PJM benchmark.']];
 let mode=0,csv;

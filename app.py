@@ -92,9 +92,9 @@ def upload(path,unit):
 with gr.Blocks(title="GridCast Xmas",delete_cache=(1800,3600)) as demo:
     gr.HTML("""<div id="hero"><span>GRIDCAST XMAS &nbsp; / &nbsp; MERRY SHIPMAS 2026</span>
     <h1>What happens when campus goes quiet?</h1>
-    <p>Explore hourly electricity demand with Chronos-3 Mini. Compare each forecast with what the meter recorded.</p></div>""")
+    <p>A campus energy manager is planning for a holiday closure. Should they lower tomorrow's electricity forecast for both buildings, or does one forecast already reflect the quieter day?</p></div>""")
     with gr.Tab("Campus closures"):
-        gr.Markdown("**24 November 2017** · The day after Thanksgiving. Tell the model how much activity might drop. Try 0% and 50% to see why the same advice can help one building and hurt another.")
+        gr.Markdown("**24 November 2017** · The day after Thanksgiving. Try 0% and 50%. Compare each forecast with the meter readings. A lower mean absolute error (MAE) means a closer match.")
         dip=gr.Slider(0,50,50,step=5,label="Expected all-day reduction (%)")
         values=campus(50)
         targets=[]

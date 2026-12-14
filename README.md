@@ -12,7 +12,9 @@ pinned: false
 
 # GridCast Xmas
 
-An interactive electricity demand forecast for Merry Shipmas 2026 (Open build), exploring when local knowledge improves a forecast and when it makes things worse.
+A campus energy manager is planning for a holiday closure. Should they lower tomorrow's electricity forecast for both buildings, or does one forecast already reflect the quieter day?
+
+Replay the day after Thanksgiving with Chronos-3 Mini. At 50%, the adjustment brought Fox closer to its meter readings but pushed Bull further away. This historical comparison illustrates why a manager should review each building separately before changing the plan. Built for Merry Shipmas 2026 (Open build).
 
 ![Two campus buildings respond differently to a 50% reduction](preview.png)
 
